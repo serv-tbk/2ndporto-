@@ -1,0 +1,340 @@
+ .gradiennnntss {
+  background: linear-gradient(300deg,  #3ec1ff,#ff9e47 , hsl(0, 0%, 10%));
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.about-me {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.profile-picture-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.profile-picture:hover {
+  transform: scale(1.05);
+}
+
+#coloredtext {
+  background: linear-gradient(300deg, #3ec1ff, #ff9e47, hsl(0, 0%, 10%));
+  background-size: 190% 190%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+  padding: 0.1em 0;
+  display: inline-block;
+  
+  
+}
+.currentlearning {
+  margin-bottom: 100px;
+}
+.profiles {
+
+  margin-top: 150px;
+}
+
+#learningcards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+  gap: 20px;
+}
+
+#cardcolored {
+  background: linear-gradient(300deg, #3ec1ff, #dc143c, hsl(0, 0%, 10%));
+  background-size: 190% 190%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+  padding: 0.1em 0;
+  display: inline-block;
+  animation: gradient-animation 5s ease infinite;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+/* Responsive adjustments for different screen sizes */
+@media (max-width: 768px) {
+  .card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  #learningcards {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .card .bi {
+    font-size: 2rem !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .card {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  #learningcards {
+    gap: 15px;
+  }
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card .d-flex {
+  flex: 1;
+  height: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.card .d-flex > div {
+  flex: 1;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card .bi {
+  transition: transform 0.3s ease, color 0.3s ease;
+  opacity: 0.7;
+}
+
+.card:hover .bi {
+  transform: scale(1.1);
+  opacity: 1;
+  color: #3ec1ff !important;
+}
+
+.educationbackground .list-group {
+  width: 500px;
+  
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.educationbackground .list-group-item {
+  width: 100%;
+}
+
+.educationbackground .list-group-item .d-flex {
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.educationbackground .list-group-item h6 {
+  text-align: left;
+  margin-bottom: 0.25rem;
+}
+
+.educationbackground .list-group-item p {
+  text-align: left;
+  margin-bottom: 0;
+}
+
+/* Responsive fixes for education background */
+@media (max-width: 768px) {
+  .educationbackground .list-group {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .educationbackground .list-group-item {
+    padding: 15px 10px;
+  }
+  
+  .educationbackground .list-group-item .d-flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .educationbackground .list-group-item small {
+    text-align: left;
+    margin-top: 5px;
+  }
+  
+  .educationbackground .list-group-item h6 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .educationbackground .list-group-item p {
+    font-size: 0.9rem;
+  }
+}
+
+.projects {
+  padding: 80px 0;
+}
+
+.project-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-card .bi {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.project-card:hover .bi {
+  transform: scale(1.1);
+  color: #3ec1ff !important;
+}
+
+.project-links {
+  margin-top: 1rem;
+}
+
+.project-links .btn {
+  margin: 0 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.project-links .btn:hover {
+  transform: translateY(-2px);
+}
+
+.gradient-line-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.gradient-line {
+  height: 2px;
+  flex: 1;
+  max-width: 200px;
+  background: linear-gradient(300deg, #3ec1ff, #ff9e47, hsl(0, 0%, 10%));
+  background-size: 190% 190%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+.projects-soon-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #6c757d;
+  white-space: nowrap;
+  padding: 0 20px;
+}
+
+.contactperson {
+  margin-top: 50px;
+}
+
+#footersss{
+  margin-top: 100px;
+  background: linear-gradient(300deg, #3ec1ff, #ff9e47, hsl(0, 0%, 10%));
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+  padding: 40px 0;
+  color: white;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#footersss a {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+#footersss a:hover {
+  opacity: 0.8;
+}
+
+.contact-card {
+  padding: 30px 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  height: 100%;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.contact-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.contact-link:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.contact-card .bi {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-card:hover .bi {
+  transform: scale(1.1);
+  color: #3ec1ff !important;
+}
